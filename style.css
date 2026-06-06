@@ -81,26 +81,36 @@
 .htyq-tabs {
     background: #0f172a;
     border-bottom: 1px solid #334155;
-    padding: 8px 12px 0;
+    padding: 8px 8px 4px;
 }
 .htyq-tab-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
+    gap: 4px;
+    justify-content: flex-start;
 }
 .htyq-tab-btn {
-    background: transparent;
-    border: none;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
     color: #94a3b8;
-    padding: 6px 14px;
-    border-radius: 8px;
+    padding: 4px 8px;
+    border-radius: 4px;
     cursor: pointer;
-    font-size: 13px;
+    font-size: 11px;
     transition: all 0.2s;
+    flex: 1 1 auto;
+    text-align: center;
+    white-space: nowrap;
+}
+.htyq-tab-btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #e2e8f0;
 }
 .htyq-tab-btn.active {
     background: #3b82f6;
+    border-color: #2563eb;
     color: white;
+    font-weight: bold;
 }
 .htyq-view {
     display: none;
