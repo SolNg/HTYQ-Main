@@ -1,0 +1,10 @@
+{
+  "display_name": "🌐 Động Cơ Sống",
+  "author": "YourName",
+  "description": "Quả cầu Trái Đất có thể kéo thả, bấm vào để mở bảng điều khiển Động Cơ Sống",
+  "version": "1.6.0",
+  "license": "MIT",
+  "type": "extension",
+  "js": "main.js",
+  "css": "style.css"
+}
